@@ -1,0 +1,65 @@
+{
+  "full_corpus": {
+    "n": 113694,
+    "chars_mean": 633.0937956268581,
+    "chars_median": 544.0,
+    "chars_p95": 1419.3499999999913,
+    "words_mean": 91.10804439988038,
+    "words_median": 78.0,
+    "words_p95": 207.0
+  },
+  "train": {
+    "n": 18095,
+    "chars_mean": 634.011881735286,
+    "chars_median": 542.0,
+    "chars_p95": 1432.0,
+    "words_mean": 91.33628074053605,
+    "words_median": 77.0,
+    "words_p95": 208.0
+  },
+  "test": {
+    "n": 2011,
+    "chars_mean": 624.2302337145699,
+    "chars_median": 531.0,
+    "chars_p95": 1392.0,
+    "words_mean": 89.79114868224764,
+    "words_median": 76.0,
+    "words_p95": 200.0
+  },
+  "holdout": {
+    "n": 1200,
+    "chars_mean": 643.4191666666667,
+    "chars_median": 555.5,
+    "chars_p95": 1391.1499999999999,
+    "words_mean": 90.92416666666666,
+    "words_median": 79.0,
+    "words_p95": 198.04999999999995
+  },
+  "form_balance_full": {
+    "10-K": 113419,
+    "8-K": 275
+  },
+  "form_balance_train": {
+    "10-K": 18000,
+    "8-K": 95
+  },
+  "form_balance_test": {
+    "10-K": 2000,
+    "8-K": 11
+  },
+  "form_balance_holdout": {
+    "10-K": 1034,
+    "8-K": 166
+  },
+  "incident_hint_rate": {
+    "train": 0.19171041724233215,
+    "test": 0.19293883639980108,
+    "holdout": 0.2975
+  },
+  "unique_ciks": {
+    "train": 4357,
+    "test": 1255,
+    "holdout": 183
+  },
+  "holdout_ciks_disjoint": true
+}
